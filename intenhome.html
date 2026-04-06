@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Website</title>
+  
+  <link rel="stylesheet" href="intenhome.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">MyShop</div>
+
+    <ul class="nav-links">
+      <li><a href="intenhome.html">Home</a></li>
+      <li><a href="intenproductpage.html">Products</a></li>
+      <li><a href="intenproductview.html">Product view</a></li>
+      <li><a href="intencategory.html">Category</a></li>
+      <li><a href="intenpro.html">Cart</a></li>
+      <li><a href="intenpro.html">Checkout</a></li>
+      <li><a href="intenpro.html"> Order Confirmation</a></li>
+      <li><a href="intenabout.html">About Us</a></li>
+      <li><a href="intencontact.html">Contact Us</a></li>
+    </ul>
+    <div class="search-box"><a href="intensearch.html">
+      <input type="text" id="search" placeholder="Search...">
+      <button onclick="searchProduct()">Search</button></a>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h1>Welcome to MyShop</h1>
+    <p>Your one-stop online store</p>
+  </section>
+
+  <!-- Image Slider -->
+  <section id="slider">
+    <div class="slider-container">
+      <div class="slides">
+        <a href="#products"><img src="  file:///C:/Users/kumar/OneDrive/intenhome.html/camera1.jpg" class="slide"></a>
+        <a href="#products"><img src=" file:///C:/Users/kumar/OneDrive/intenhome.html/camera2.jpg" class="slide"></a>
+        <a href="#products"><img src=" file:///C:/Users/kumar/OneDrive/intenhome.html/camera3.jpg" class="slide"></a>
+        <a href="#products"><img src=" file:///C:/Users/kumar/OneDrive/Documents/Desktop/istudioproject/camera13.jpg " class="slide"></a>
+      </div>
+      <button class="prev" onclick="prevSlide()">❮</button>
+      <button class="next" onclick="nextSlide()">❯</button>
+    </div>
+  </section>
+
+  <section class="category-section">
+    <h2>Shop by Category</h2>
+
+    <div class="category-container">
+
+        <div class="category-card" onclick="selectCategory('Electronics')">
+            <img src=" file:///C:/Users/kumar/OneDrive/Documents/Desktop/istudioproject/camera6.jpg" alt="Electronics">
+            <h3>Electronics</h3>
+        </div>
+<div class="category-card" onclick="selectCategory('Fashion')">
+            <img src=" file:///C:/Users/kumar/OneDrive/Documents/Desktop/istudioproject/camera5.jpg" alt="Fashion">
+            <h3>Fashion</h3>
+        </div>
+
+        <div class="category-card" onclick="selectCategory('Home')">
+            <img src=" file:///C:/Users/kumar/OneDrive/Documents/Desktop/istudioproject/camera7.jpg" alt="Grocesory">
+            <h3>Grocesory</h3>
+        </div>
+
+        <div class="category-card" onclick="selectCategory('Books')">
+            <img src=" file:///C:/Users/kumar/OneDrive/Documents/Desktop/istudioproject/camera4" alt="Books">
+            <h3>Books</h3>
+        </div>
+
+    </div>
+
+    <p id="output"></p>
+
+</section>
+
+<section class="product-section">
+    <h2>Latest Products</h2>
+
+    <div class="product-container" id="productContainer">
+        <!-- Products will be loaded by JavaScript -->
+    </div>
+
+    <p id="cartMessage"></p>
+</section>
+
+<section class="feature-section">
+    <h2>Our Features</h2>
+
+    <div class="feature-container">
+
+        <div class="feature-card" onclick="showFeature('Free Delivery')">
+            <i class="icon">🚚</i>
+            <h3>Free Delivery</h3>
+            <p>On all orders above ₹499</p>
+        </div>
+
+        <div class="feature-card" onclick="showFeature('Secure Payment')">
+            <i class="icon">🔒</i>
+            <h3>Secure Payment</h3>
+            <p>100% safe and secure</p>
+        </div>
+
+        <div class="feature-card" onclick="showFeature('Easy Returns')">
+            <i class="icon">🔄</i>
+            <h3>Easy Returns</h3>
+            <p>7 days return policy</p>
+        </div>
+
+        <div class="feature-card" onclick="showFeature('24/7 Support')">
+            <i class="icon">📞</i>
+            <h3>24/7 Support</h3>
+            <p>Customer support anytime</p>
+        </div>
+
+    </div>
+
+    <p id="featureMessage"></p>
+
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Company Info -->
+        <div class="footer-box">
+            <h3>MyShop</h3>
+            <p>Your trusted online shopping partner.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Category</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Customer Support -->
+        <div class="footer-box">
+            <h3>Customer Support</h3>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Returns</a></li>
+                <li><a href="#">Shipping</a></li>
+                <li><a href="#">FAQs</a></li>
+            </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-box">
+            <h3>Subscribe</h3>
+            <input type="email" id="email" placeholder="Enter your email">
+            <button onclick="subscribe()">Subscribe</button>
+        </div>
+
+    </div>
+
+    <!-- Bottom Footer -->
+    <div class="footer-bottom">
+        <p>© 2026 MyShop | All Rights Reserved</p>
+    </div>
+</footer>
+
+<button id="scrollTopBtn" onclick="scrollToTop()">↑</button>
+
+  <script src="intenhome.js"></script>
+  </body>
+</html>

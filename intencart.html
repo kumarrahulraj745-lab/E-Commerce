@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+    }
+     /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #333;
+      padding: 15px 20px;
+      color: white;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-links li {
+      margin: 0 15px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+        .nav-links a:hover {
+      color: #ff9800;
+    }
+
+    .search-box {
+      display: flex;
+    }
+
+    .search-box input {
+      padding: 5px;
+      border: none;
+      outline: none;
+    }
+
+    .search-box button {
+      padding: 6px 10px;
+      border: none;
+      background: #ff9800;
+      color: white;
+      cursor: pointer;
+    }
+
+    .search-box button:hover {
+      background: #e68900;
+    }
+    .footer {
+    background: #222;
+    color: #fff;
+    padding: 40px 20px 10px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.footer-box {
+    width: 220px;
+}
+
+.footer-box h3 {
+    margin-bottom: 10px;
+}
+
+.footer-box p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+.footer-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-box ul li {
+    margin: 8px 0;
+}
+
+.footer-box ul li a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-box ul li a:hover {
+    color: #fff;
+}
+
+.footer-box input {
+    padding: 8px;
+    width: 100%;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.footer-box button {
+    padding: 8px 15px;
+    border: none;
+    background: #ff9800;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.footer-box button:hover {
+    background: #e68900;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #444;
+    margin-top: 20px;
+    padding-top: 10px;
+    font-size: 14px;
+    color: #aaa;
+}
+#scrollTopBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 100;
+    font-size: 20px;
+    border: none;
+    outline: none;
+    background-color: #2196f3;
+    color: white;
+    cursor: pointer;
+    padding: 12px 15px;
+    border-radius: 50%;
+    display: none;
+    transition: 0.3s;
+}
+
+#scrollTopBtn:hover {
+    background-color: #0b7dda;
+}
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  margin: 0;
+}
+
+.title {
+  text-align: center;
+  margin: 20px;
+}
+
+.cart-container {
+  width: 90%;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+img {
+  width: 60px;
+}
+
+button {
+  padding: 5px 10px;
+  margin: 2px;
+  cursor: pointer;
+}
+
+.cart-summary {
+  text-align: right;
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.footer {
+    background: #222;
+    color: #fff;
+    padding: 40px 20px 10px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.footer-box {
+    width: 220px;
+}
+
+.footer-box h3 {
+    margin-bottom: 10px;
+}
+
+.footer-box p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+.footer-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-box ul li {
+    margin: 8px 0;
+}
+
+.footer-box ul li a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-box ul li a:hover {
+    color: #fff;
+}
+
+.footer-box input {
+    padding: 8px;
+    width: 100%;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.footer-box button {
+    padding: 8px 15px;
+    border: none;
+    background: #ff9800;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.footer-box button:hover {
+    background: #e68900;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #444;
+    margin-top: 20px;
+    padding-top: 10px;
+    font-size: 14px;
+    color: #aaa;
+}
+#scrollTopBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 100;
+    font-size: 20px;
+    border: none;
+    outline: none;
+    background-color: #2196f3;
+    color: white;
+    cursor: pointer;
+    padding: 12px 15px;
+    border-radius: 50%;
+    display: none;
+    transition: 0.3s;
+}
+
+#scrollTopBtn:hover {
+    background-color: #0b7dda;
+}
+
+    </style>
+</head>
+<body>
+      <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">MyShop</div>
+
+    <ul class="nav-links">
+       <li><a href="intenhome.html">Home</a></li>
+      <li><a href="intenproductpage.html">Products</a></li>
+      <li><a href="intenproductview.html">Product view</a></li>
+      <li><a href="intencat.html">Category</a></li>
+      <li><a href="intencart.html">Cart</a></li>
+      <li><a href="intencheckout.html">Checkout</a></li>
+      <li><a href="intenorder.html"> Order Confirmation</a></li>
+      <li><a href="intenabout.html">About Us</a></li>
+      <li><a href="intencontact.html">Contact Us</a></li>
+    </ul>
+    <div class="search-box"><a href="intensearch.html">
+      <input type="text" id="search" placeholder="Search...">
+      <button onclick="searchProduct()">Search</button></a>
+    </div>
+  </nav>
+
+  <h1 class="title">Shopping Cart</h1>
+
+<div class="cart-container">
+  <table>
+    <thead>
+      <tr>
+        <th>Product</th>
+        <th>Title</th>
+        <th>Price</th>
+        <th>Quantity</th>
+        <th>Total</th>
+      </tr>
+    </thead>
+
+    <tbody id="cartItems">
+      <!-- Products will load here -->
+    </tbody>
+  </table>
+
+  <!-- Total Section -->
+  <div class="cart-summary">
+    <h2>Total Amount: ₹<span id="grandTotal">0</span></h2>
+  </div>
+</div>
+
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Company Info -->
+        <div class="footer-box">
+            <h3>MyShop</h3>
+            <p>Your trusted online shopping partner.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="intenhome.html">Home</a></li>
+                <li><a href="intenproductpage.html">Products</a></li>
+                <li><a href="intencat.html">Category</a></li>
+                <li><a href="intencontact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Customer Support -->
+        <div class="footer-box">
+            <h3>Customer Support</h3>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Returns</a></li>
+                <li><a href="#">Shipping</a></li>
+                <li><a href="#">FAQs</a></li>
+            </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-box">
+            <h3>Subscribe</h3>
+            <input type="email" id="email" placeholder="Enter your email">
+            <button onclick="subscribe()">Subscribe</button>
+        </div>
+
+    </div>
+
+    <!-- Bottom Footer -->
+    <div class="footer-bottom">
+        <p>© 2026 MyShop | All Rights Reserved</p>
+    </div>
+</footer>
+<button id="scrollTopBtn" onclick="scrollToTop()">↑</button>
+
+</body>
+<script>
+
+let cart = [
+  {
+    title: "Smart Watch",
+    price: 2999,
+    quantity: 1,
+    image: "  file:///C:/Users/kumar/OneDrive/Documents/Desktop/istudioproject/camera9.jpg"
+  },
+  {
+    title: "Headphones",
+    price: 1499,
+    quantity: 2,
+    image: "  file:///C:/Users/kumar/OneDrive/Documents/Desktop/istudioproject/camera11.jpg"
+  },
+  {
+    title: "Laptop",
+    price: 35000,
+    quantity: 2,
+    image: "  file:///C:/Users/kumar/OneDrive/Documents/Desktop/istudioproject/camera13.jpg "
+  }
+];
+
+const cartItems = document.getElementById("cartItems");
+const grandTotal = document.getElementById("grandTotal");
+
+// Render cart
+function renderCart() {
+  cartItems.innerHTML = "";
+  let total = 0;
+
+  cart.forEach((item, index) => {
+    let itemTotal = item.price * item.quantity;
+    total += itemTotal;
+
+    let row = `
+      <tr>
+        <td><img src="${item.image}"></td>
+        <td>${item.title}</td>
+        <td>₹${item.price}</td>
+        <td>
+          <button onclick="decreaseQty(${index})">-</button>
+          ${item.quantity}
+          <button onclick="increaseQty(${index})">+</button>
+        </td>
+        <td>₹${itemTotal}</td>
+      </tr>
+    `;
+
+    cartItems.innerHTML += row;
+  });
+
+  grandTotal.innerText = total;
+}
+
+// Increase quantity
+function increaseQty(index) {
+  cart[index].quantity++;
+  renderCart();
+}
+
+// Decrease quantity
+function decreaseQty(index) {
+  if (cart[index].quantity > 1) {
+    cart[index].quantity--;
+  } else {
+    cart.splice(index, 1); // remove item
+  }
+  renderCart();
+}
+
+// Initial load
+renderCart();
+
+// Call function on load
+window.onload = loadProducts;
+  
+      
+ function showFeature(feature) {
+    document.getElementById("featureMessage").innerText =
+        feature + " feature selected!";
+}
+function subscribe() {
+    let email = document.getElementById("email").value;
+
+    if (email === "") {
+        alert("Please enter your email!");
+    } else {
+        alert("Subscribed successfully with " + email);
+        document.getElementById("email").value = "";
+    }
+}
+// Show button when scrolling down
+window.onscroll = function () {
+    let btn = document.getElementById("scrollTopBtn");
+
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        btn.style.display = "block";
+    } else {
+        btn.style.display = "none";
+    }
+};
+
+// Scroll to top smoothly
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+</script>
+</html>
